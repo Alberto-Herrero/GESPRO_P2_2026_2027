@@ -1,3 +1,4 @@
 Creación y organización proyecto base - Commit 1 para la rama #1 (Commit #6)
 Creación de cuaderno jupyter para comprensión de prompting - Commit 2 para issue 11
 Actualización prompt con Llama3.1 - Commit 3 issue 11
+Mapa base OSM - Commit 1
