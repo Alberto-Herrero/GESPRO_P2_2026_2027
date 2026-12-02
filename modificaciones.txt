@@ -3,3 +3,4 @@ Creación de cuaderno jupyter para comprensión de prompting - Commit 2 para iss
 Actualización prompt con Llama3.1 - Commit 3 issue 11
 Mapa base OSM - Commit 1
 Mapa base OSM - Commit 2
+Intro, resumen y palabras clave - Commit 1
